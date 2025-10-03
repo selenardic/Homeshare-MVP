@@ -6,7 +6,6 @@ This is an MVP for a **Homeshare platform** that connects elderly people with sp
 
 The focus is on **trust + accessibility**, while testing whether both sides are willing to engage.  
 
----
 
 ## Problem
 - UK students face a housing shortage + rising rents.  
