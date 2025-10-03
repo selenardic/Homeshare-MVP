@@ -1,0 +1,56 @@
+# Product Requirement Document — Homeshare MVP
+
+## 1. Problem
+Housing in the UK is increasingly expensive, while many elderly people have spare rooms and feel socially isolated.  
+Students and young professionals need affordable, safe housing near universities and cities.  
+There is no widely adopted, trusted platform to connect these two groups.
+
+## 2. Goals
+- Create a simple, safe way to match elderly hosts with students/young professionals.
+- Validate demand on both sides (elderly hosts + students).
+- Build trust by ensuring profiles are vetted and transparent.
+- MVP focus: matching + communication, not full payments or legal contracts.
+
+## 3. Non-Goals
+- Handling full tenancy agreements or rental contracts.
+- Deep integrations with DBS / government checks (future phase).
+- Advanced monetisation (subscription, commission).
+
+## 4. Target Users
+- **Elderly Hosts:** 65+, with spare rooms, open to companionship and supplemental income.  
+- **Students/Young Professionals:** 18–30, seeking affordable housing, open to intergenerational living.  
+- **Secondary Users:** Family members of elderly hosts (gatekeepers).
+
+## 5. User Stories
+1. As an **elderly host**, I want to create a simple profile with my spare room details so that I can be discovered by suitable tenants.  
+2. As a **student**, I want to search/filter by location, budget, and lifestyle so that I can find a good match quickly.  
+3. As a **family member**, I want to see that my parents’ host profile is verified, so I can feel confident in their safety.  
+4. As a **host and student**, I want to securely message each other, so we can decide if we’re a good match.
+
+## 6. Acceptance Criteria
+- Hosts can create profiles with room details and preferences.  
+- Students can create profiles with a budget and preferences.  
+- Matching is possible based on location, budget, and lifestyle tags.  
+- Verified status or placeholder trust marker appears on profiles.  
+- Users can send/receive messages.  
+
+
+## 7. Metrics to Measure Success
+- # of host sign-ups  
+- # of student sign-ups  
+- Match rate (% of students who get at least one suggested host)  
+- Messages exchanged per user  
+- Conversion: % of matches that result in a stay agreement (tracked manually in MVP)
+
+
+## 8. Risks & Assumptions
+- **Risk:** Elderly participants may not sign up directly → need charity/university intermediaries.  
+- **Assumption:** Students are highly motivated due to housing costs.  
+- **Risk:** Safeguarding concerns may slow adoption.  
+- **Assumption:** Starting with a trusted pilot partner (e.g. charity/university) reduces barriers.
+
+
+## 9. Roadmap (Now / Next / Later)
+- **Now (MVP):** Profiles, matching, basic messaging.  
+- **Next:** Identity verification, family member onboarding, safety features.  
+- **Later:** Payments, tenancy support, expansion beyond pilot city.
